@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://naman-kumar2397.github.io">
+  <a href="https://naman-kumar2397.github.io?utm_source=github&utm_campaign=github-readme">
     <img src="https://naman-kumar2397.github.io/og.png?v=2" width="760" alt="Naman Kumar, Lead Site Reliability Engineer">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://naman-kumar2397.github.io"><strong>Website</strong></a>
+  <a href="https://naman-kumar2397.github.io?utm_source=github&utm_campaign=github-readme"><strong>Website</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://naman-kumar2397.github.io/resume/"><strong>Resume</strong></a>
+  <a href="https://naman-kumar2397.github.io/resume/?utm_source=github&utm_campaign=github-readme"><strong>Resume</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/-namankumar/"><strong>LinkedIn</strong></a>
 </p>
@@ -33,23 +33,23 @@ on Amazon Bedrock, from incident response to a governed AI gateway. Based in Mel
 
 ### Selected work
 
-**[Alfred: a multi-agent AI SRE](https://naman-kumar2397.github.io/projects/alfred/)**<br>
+**[Alfred: a multi-agent AI SRE](https://naman-kumar2397.github.io/projects/alfred/?utm_source=github&utm_campaign=github-readme)**<br>
 Live in production on Amazon Bedrock AgentCore, orchestrating AWS DevOps Agent with Datadog,
 Dynatrace, Buildkite and GitHub specialists.
 
-**[A governed AI gateway on Amazon Bedrock](https://naman-kumar2397.github.io/projects/claude-bedrock-proxy/)**<br>
+**[A governed AI gateway on Amazon Bedrock](https://naman-kumar2397.github.io/projects/claude-bedrock-proxy/?utm_source=github&utm_campaign=github-readme)**<br>
 One governed endpoint for Anthropic and OpenAI models in GitHub Copilot, Claude Code, Xcode and
 Android Studio, with a server-side guardrail on every request.
 
-**[Re-platforming a 68-queue CI fleet](https://naman-kumar2397.github.io/projects/buildkite-golden-ami/)**<br>
+**[Re-platforming a 68-queue CI fleet](https://naman-kumar2397.github.io/projects/buildkite-golden-ami/?utm_source=github&utm_campaign=github-readme)**<br>
 68 Buildkite queues across 41 AWS accounts moved to one hardened Golden AMI, managed as code,
 with zero production impact.
 
-**[It's What's Inside: The Game](https://naman-kumar2397.github.io/projects/netflix-game-launch/)**<br>
+**[It's What's Inside: The Game](https://naman-kumar2397.github.io/projects/netflix-game-launch/?utm_source=github&utm_campaign=github-readme)**<br>
 SRE lead for a Netflix game launch at AKQA: Kubernetes clusters that scaled to 50k+ concurrent
 users in the first 10 minutes.
 
-**[Large-scale observability migrations](https://naman-kumar2397.github.io/projects/observability-migrations/)**<br>
+**[Large-scale observability migrations](https://naman-kumar2397.github.io/projects/observability-migrations/?utm_source=github&utm_campaign=github-readme)**<br>
 ~880M and 20M+ log events per week moved to Datadog, across two organisations.
 
 **[Buildkite Build Watcher](https://chromewebstore.google.com/detail/buildkite-build-watcher/ppaolcakoopkiaeigaeamcakhafiicii)** &nbsp;<sub>side project &middot; [source](https://github.com/naman-kumar2397/chrome_buildkite)</sub><br>
@@ -88,7 +88,7 @@ Languages  Python · TypeScript · Shell
 <br>
 
 <p align="center">
-<sub>The full story, told as a git log: <a href="https://naman-kumar2397.github.io">naman-kumar2397.github.io</a></sub>
+<sub>The full story, told as a git log: <a href="https://naman-kumar2397.github.io?utm_source=github&utm_campaign=github-readme">naman-kumar2397.github.io</a></sub>
 </p>
 
 
